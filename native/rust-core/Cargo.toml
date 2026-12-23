@@ -1,0 +1,17 @@
+[package]
+name = "aifusion-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Local-first orchestration core for AI-FUSION Android"
+
+[lib]
+name = "aifusion_core"
+crate-type = ["rlib", "cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
